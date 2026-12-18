@@ -1,4 +1,4 @@
-# td_pipeline
+# TD_ToolBox
 
 A personal collection of pipeline tools, scripts and notes, focused on **USD / Solaris workflows** and **DCC tool development in Python** for VFX and Animation production.
 
